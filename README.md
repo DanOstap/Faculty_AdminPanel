@@ -1,5 +1,7 @@
 # Faculty Admin Panel
 
+> Note: This frontend was written with AI.
+
 ## Proxy
 
 `proxy.conf.json` forwards `/api/*` from `http://localhost:4200` to `http://localhost:5057`:
